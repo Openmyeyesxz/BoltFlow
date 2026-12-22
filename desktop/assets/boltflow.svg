@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>BoltFlow · 闪电</title>
+  <desc>黑色底面上，一道亮黄色闪电从右上方斜落。两端迸出带金色辉光的分叉电弧。</desc>
+  <defs>
+    <clipPath id="tile">
+      <rect width="256" height="256" rx="0"/>
+    </clipPath>
+    <radialGradient id="night" cx=".5" cy=".48" r=".58">
+      <stop stop-color="#121005"/>
+      <stop offset=".7" stop-color="#050505"/>
+      <stop offset="1" stop-color="#010102"/>
+    </radialGradient>
+    <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="147" y1="18" x2="107" y2="235">
+      <stop stop-color="#fffeb5"/>
+      <stop offset=".27" stop-color="#fff20a"/>
+      <stop offset=".55" stop-color="#ffdc00"/>
+      <stop offset="1" stop-color="#ffbb00"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2=".6" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#fff36c"/>
+    </linearGradient>
+    <radialGradient id="flash">
+      <stop stop-color="#ffffdf"/>
+      <stop offset=".1" stop-color="#fffda7" stop-opacity=".98"/>
+      <stop offset=".35" stop-color="#ffd617" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#ff9d00" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="bloom" x="-.4" y="-.4" width="1.8" height="1.8">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="corona" x="-.2" y="-.2" width="1.4" height="1.4">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+
+    <path id="bolt" d="M166 25Q172 19 170 27L136 110L193 100Q201 99 196 105L91 230Q84 238 87 228L121 141L63 151Q56 152 60 146Z"/>
+    <path id="leaders" d="
+      M167 27L145 43L142 33L110 55L116 42L82 72L89 60L78 62L122 33L118 45L144 26L147 37Z
+      M169 24L182 53L192 43L198 78L208 66L207 87L218 105L204 89L205 74L196 85L190 50L181 59Z
+      M89 228L109 202L109 215L137 193L134 204L162 183L154 195L163 191L125 216L129 204L105 223L104 214Z
+      M89 230L78 208L66 211L62 186L54 194L47 165L56 187L64 177L70 207L80 204Z"/>
+    <path id="branches" d="
+      M113 40L103 37L108 30L72 49L102 34L99 39L109 43Z
+      M92 59L82 62L76 74L54 89L74 72L78 60L97 57Z
+      M181 55L168 76L173 74L164 96L179 68L173 71L185 52Z
+      M197 79L212 89L210 95L232 119L213 94L215 87L197 76Z
+      M98 107L69 126L75 109L33 143L58 112L47 115L67 89L53 112L65 109L49 127L81 102L76 118Z
+      M56 117L47 100L40 108L36 91L37 113L46 105L54 119Z
+      M151 158L182 129L179 144L221 114L203 148L219 141L185 188L210 148L198 155L212 124L175 151L178 136Z
+      M202 148L181 165L182 178L161 188L179 177L178 164L202 145Z
+      M144 205L151 210L170 200L181 203L170 197L152 207L147 202Z
+      M68 203L84 183L76 186L92 158L80 183L89 179L69 206Z"/>
+    <g id="plasma">
+      <use href="#leaders"/>
+      <use href="#branches"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#tile)">
+    <rect width="256" height="256" fill="url(#night)"/>
+    <g id="light">
+      <use href="#bolt" fill="#ffab00" opacity=".46" filter="url(#bloom)"/>
+      <use href="#plasma" fill="#ffb000" stroke="#ff9d00" stroke-width="6" stroke-linejoin="round" opacity=".58" filter="url(#bloom)"/>
+      <use href="#plasma" fill="#ffdf00" stroke="#ffce00" stroke-width="1.9" stroke-linejoin="round" filter="url(#corona)"/>
+    </g>
+    <use id="filaments" href="#plasma" fill="#fff893"/>
+    <g id="sparks" fill="#ffe32a">
+      <path d="M66 57L79 49L73 56Z M144 60L153 48L149 58Z M62 71L54 88L55 79Z M191 100L186 87L191 94Z M42 146L54 140L49 145Z M177 157L165 174L169 163Z M175 198L191 181L184 193Z M106 196L98 209L101 198Z M62 160L67 169L63 167Z"/>
+      <circle cx="87" cy="78" r="1.6"/><circle cx="130" cy="20" r="1.2"/>
+      <circle cx="199" cy="60" r="1.5"/><circle cx="53" cy="174" r="1.3"/>
+      <circle cx="179" cy="185" r="1.6"/><circle cx="149" cy="223" r="1.4"/>
+    </g>
+    <g id="main">
+      <use id="body" href="#bolt" fill="url(#gold)"/>
+      <path id="facets" fill="#ffb600" d="M170 27L136 110L193 100L125 120Z M196 105L91 230L169 120Z"/>
+      <path fill="url(#shine)" d="M168 23L72 143L60 149L60 146L166 25Z M121 141L131 134L87 230Z"/>
+    </g>
+    <g id="terminals">
+      <circle cx="167" cy="27" r="24" fill="url(#flash)"/>
+      <circle cx="89" cy="228" r="20" fill="url(#flash)"/>
+      <path fill="#ffffe0" d="M148 39L165 26L169 13L169 24L180 22L170 28L172 39L166 30Z M88 216L90 226L103 221L91 230L88 239L87 231L78 234L86 228Z"/>
+    </g>
+  </g>
+</svg>

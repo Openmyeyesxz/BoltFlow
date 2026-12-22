@@ -1,0 +1,11 @@
+target/
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.pdb
+*.part/
+*-data/
+.vscode/
+.idea/

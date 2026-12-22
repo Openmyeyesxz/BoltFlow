@@ -1,0 +1,59 @@
+BoltFlow 个人非商业使用许可 1.0
+Copyright © 2026 Zhenhui Xiong
+
+1. 适用范围
+
+本许可适用于权利人有权授权的 BoltFlow 原创代码、界面、图标、文档及其编译形式。第三方组件及其原有许可单独适用。请在使用或分发前阅读本许可。不同意时，请勿行使本许可授予的权利。法律另有规定的权利不受影响。中英文如有不一致，以中文为准。
+
+2. 个人使用与分享
+
+权利人免费、非独占地允许自然人出于个人非商业目的查看、学习、复制、修改、编译和运行上述内容，并以个人身份免费分享原版或修改版的源码及编译成品。分享时须保留本许可、版权标识和第三方声明，向接收者说明适用条款，并将相同条件用于所分享的 BoltFlow 原创部分。修改版须明确标示改动，不得冒充官方版本或暗示背书。
+
+3. 其他用途
+
+商业用途和超出上述范围的使用须另获权利人授权。商业用途包括出售、出租、提供收费服务、集成到商业产品、广告变现以及用于营利性业务的内部运营。是否直接收费并非唯一判断依据。未明确授予的权利由相应权利人保留。
+
+4. 第三方组件
+
+第三方组件保留各自的版权、许可和例外。本许可不限制第三方许可已授予的权利。在所链接的 LGPL 库的许可要求范围内，允许用户为自己修改软件、为调试这些修改进行逆向工程，并替换接口兼容的动态库。第三方组件适用其自身许可。
+
+5. Windows 包中的 Microsoft 组件
+
+本节仅适用于随 Windows 程序提供的 Microsoft 可分发代码，包括链接到程序的代码。这些代码仅可作为本程序的一部分在 Windows 上使用。除适用法律或独立许可另有允许外，不得单独复制、提取、发布、转让、出租、出借、修改、规避技术限制、逆向工程、反编译或反汇编这些代码，不得删改其权利标识或暗示 Microsoft 的认可。
+
+分发含这些代码的程序前，分发者须同意并遵守本节，取得适用的分发权，保留完整声明，仅随具备实质功能的程序提供未经修改且获准分发的组件。静态库仅可提供链接结果。不得将这些代码用于恶意、欺骗或违法程序，也不得对其施加公开源码或允许修改的要求。分发者须要求后续分发者和外部最终用户同意保护程度不低于适用 Microsoft 许可的条款，并遵守适用的出口管制规定。自行构建或重新打包时须另行核对工具与组件的许可。
+
+6. 责任限制
+
+在适用法律允许的最大范围内，软件按现状提供，权利人不作明示或默示担保，不承担因使用或无法使用软件而产生的损失。法律不允许排除或限制的责任不受影响。
+
+BoltFlow Personal Non-Commercial License 1.0
+Copyright © 2026 Zhenhui Xiong
+
+English translation. The Chinese text governs if the two versions differ.
+
+1. Scope
+
+This license covers the original BoltFlow code, interface, icons, documentation and compiled forms that the rights holder is entitled to license. Third-party components retain their own licenses. Read these terms before use or distribution. If you disagree, do not exercise the rights granted here. Statutory rights remain unaffected.
+
+2. Personal use and sharing
+
+Individuals receive a free, non-exclusive license to study, view, copy, modify, compile and run the covered material for personal, non-commercial purposes. They may share original or modified source and binaries free of charge in their personal capacity. Preserve this license, copyright notices and third-party notices. Inform recipients of the applicable terms and keep the original BoltFlow material under the same conditions. Clearly identify changes and do not present modified versions as official or endorsed.
+
+3. Other uses
+
+Commercial uses and other uses outside this grant require separate permission from the rights holder. Commercial uses include sales, rentals, paid services, integration into commercial products, advertising revenue and internal use in a for-profit business. A use can be commercial even if no fee is charged. All other rights are reserved by their respective holders.
+
+4. Third-party components
+
+Each third-party component keeps its own copyright, license and exceptions. This license does not limit rights under those terms. To the extent required by the licenses of linked LGPL libraries, you may modify the software for your own use, reverse engineer it to debug those modifications and replace compatible shared libraries.
+
+5. Microsoft components in the Windows package
+
+This section covers only Microsoft distributable code provided with the Windows application, including linked code. Use it only within the application on Windows. Unless applicable law or a separate license permits otherwise, do not separately copy, extract, publish, transfer, rent, lend, modify, circumvent technical limits on, reverse engineer, decompile or disassemble this code. Keep its proprietary notices intact and do not imply Microsoft endorsement.
+
+Before redistributing an application containing this code, agree to and follow this section, obtain the applicable distribution rights and preserve all notices. Distribute only authorized, unmodified components with an application that adds substantial functionality. Distribute static libraries only as linked into the application. Do not use this code in malicious, deceptive or unlawful programs or subject it to a requirement to disclose source or permit modification. Require downstream distributors and external end users to agree to terms protecting the code at least as much as the applicable Microsoft terms. Follow applicable export controls. Check tool and component licenses separately when building or repackaging.
+
+6. Limitation of liability
+
+To the fullest extent the law permits, the software is provided as is, without express or implied warranties. The rights holder is not liable for losses resulting from use of or inability to use the software. This does not exclude or limit liability where prohibited by law.
